@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fepam Panificadora - Produtos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-bread-slice"></i>
+                <h1>Fepam Panificadora</h1>
+            </div>
+            <p class="slogan">Conheça nossos produtos fresquinhos!</p>
+            <button class="edit-btn" onclick="toggleEditor()">
+                <i class="fas fa-edit"></i> Editar Produtos
+            </button>
+        </div>
+    </header>
+
+    <!-- Editor (oculto por padrão) -->
+    <div class="editor-panel" id="editorPanel">
+        <div class="container">
+            <h2>📝 Painel de Controle</h2>
+            <div class="editor-actions">
+                <button class="btn-primary" onclick="salvarProdutos()">
+                    <i class="fas fa-save"></i> Salvar Alterações
+                </button>
+                <button class="btn-secondary" onclick="toggleEditor()">
+                    <i class="fas fa-times"></i> Fechar Editor
+                </button>
+                <button class="btn-add" onclick="adicionarProduto()">
+                    <i class="fas fa-plus"></i> Novo Produto
+                </button>
+            </div>
+            <div class="produtos-editor" id="produtosEditor"></div>
+        </div>
+    </div>
+
+    <!-- Seção Produtos -->
+    <main class="main">
+        <section class="products-section">
+            <div class="container">
+                <h2 class="section-title">Nossos Produtos</h2>
+                <div class="products-grid" id="productsGrid">
+                    <div class="loading">Carregando produtos...</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <p>Fepam Panificadora - Viamópolis, Viamão | 4,7⭐ (75 avaliações)</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

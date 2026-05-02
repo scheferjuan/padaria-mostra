@@ -1,0 +1,44 @@
+[
+  {
+    "nome": "Combo de Natal",
+    "preco": "R$ 45,00",
+    "descricao": "Combo completo para as festas",
+    "emoji": "🎁",
+    "disponivel": true
+  },
+  {
+    "nome": "Sheet Cake",
+    "preco": "R$ 35,00",
+    "descricao": "Bolo grande para compartilhar",
+    "emoji": "🍰",
+    "disponivel": true
+  },
+  {
+    "nome": "Mille-feuille",
+    "preco": "R$ 18,00",
+    "descricao": "Massa folhada com creme",
+    "emoji": "🍮",
+    "disponivel": true
+  },
+  {
+    "nome": "Pão Francês",
+    "preco": "R$ 1,50",
+    "descricao": "Fresquinho do dia",
+    "emoji": "🥖",
+    "disponivel": true
+  },
+  {
+    "nome": "Coxinha",
+    "preco": "R$ 3,50",
+    "descricao": "Salgado crocante",
+    "emoji": "🍗",
+    "disponivel": true
+  },
+  {
+    "nome": "Bolo Brigadeiro",
+    "preco": "R$ 28,00",
+    "descricao": "Clássico brasileiro",
+    "emoji": "🎂",
+    "disponivel": true
+  }
+]
